@@ -1,0 +1,7 @@
+Welcome to the itecm wiki!
+
+
+$config['base_url'] = 'http://localhost:8080/itecm/';   
+
+This line should determine if you're using port 8080 or the default. In my case, I use 8080 because of windows 10. Please, feel free to remove it so that it would be easier for you to access everything.
+
